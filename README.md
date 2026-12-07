@@ -8,6 +8,7 @@ Hier liegen Hausaufgabe und Vortrag zu jedem Trail der Staffel 1. Du öffnest si
 - [Hausaufgabe zu Trail 2](https://bop-haeger.github.io/agentic-coding-schule-staffel-1/trail-2/)
 - [Vortrag zu Trail 2 (PDF)](https://bop-haeger.github.io/agentic-coding-schule-staffel-1/trail-2/vortrag.pdf)
 - [Projekt zu Trail 2: Meme Generator](https://github.com/BoP-haeger/meme-generator-kata)
+- [Vortrag zu Trail 3 (PDF)](https://bop-haeger.github.io/agentic-coding-schule-staffel-1/trail-3/vortrag.pdf)
 
 ## Abgabe
 
